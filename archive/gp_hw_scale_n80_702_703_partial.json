@@ -1,0 +1,72 @@
+[
+  {
+    "n": 80,
+    "seed": 702,
+    "B": 162000,
+    "arm": "uniform",
+    "backend": "ibm_kawasaki",
+    "used": 162000,
+    "rmse": 0.3691662053973208,
+    "nll": 0.7885884213303374
+  },
+  {
+    "n": 80,
+    "seed": 702,
+    "B": 162000,
+    "arm": "aqka_alpha",
+    "backend": "ibm_kawasaki",
+    "used": 162000,
+    "rmse": 0.3307191162864607,
+    "nll": 0.7459457625985351
+  },
+  {
+    "n": 80,
+    "seed": 702,
+    "B": 162000,
+    "arm": "aqka_marg",
+    "backend": "ibm_kawasaki",
+    "used": 162000,
+    "rmse": 0.3940903307316391,
+    "nll": 0.8023819105564156
+  },
+  {
+    "n": 80,
+    "seed": 703,
+    "B": 162000,
+    "arm": "uniform",
+    "backend": "ibm_kawasaki",
+    "used": 162000,
+    "rmse": 0.5113401883774836,
+    "nll": 0.918529004826296
+  },
+  {
+    "n": 80,
+    "seed": 703,
+    "B": 162000,
+    "arm": "aqka_alpha",
+    "backend": "ibm_kawasaki",
+    "used": 162000,
+    "rmse": 0.40054861940383457,
+    "nll": 0.8270488390130556
+  },
+  {
+    "n": 80,
+    "seed": 703,
+    "B": 162000,
+    "arm": "aqka_marg",
+    "backend": "ibm_kawasaki",
+    "used": 162000,
+    "rmse": 0.43248601388148034,
+    "nll": 0.8433642077972003
+  },
+  {
+    "n": 80,
+    "seed": 704,
+    "B": 162000,
+    "arm": "uniform",
+    "backend": "ibm_kawasaki",
+    "used": 162000,
+    "rmse": 0.4053415287504868,
+    "nll": 4.63640240282354
+  }
+]
